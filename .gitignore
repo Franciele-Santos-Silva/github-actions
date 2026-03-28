@@ -1,0 +1,5 @@
+# Ignorar arquivos do sistema
+.DS_Store
+*.log
+*.tmp
+*.swp
